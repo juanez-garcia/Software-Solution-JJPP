@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sistema de Gestión de Tutorías - Pascual Bravo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <img id="logo" src="img/image1.jpeg" alt="logo institucional">
+                <div>
+                    <h1>Sistema de Gestión de Tutorías</h1>
+                </div>
+            </div>
+
+            <div class="actions">
+                <a href="profile.html">
+                <button id="btn-profile">Perfil</button>
+                </a>
+                <a href="login.html">
+                <button id="btn-profile">Cerrar Sesión</button>
+                </a>
+            </div>
+            
+        </header>
+
+        <main>
+            <section>
+                <div class="card">
+                    <div class="search-row">
+                        <input id="search-subject" type="text" placeholder="Buscar por materia (ej. Matemáticas)" />
+                        <select id="filter-role">
+                            <option value="all">Todos los tutores</option>
+                            <option value="student">Estudiantes avanzados</option>
+                            <option value="teacher">Docentes</option>
+                        </select>
+                    </div>
+                    <div style="display:flex;gap:10px;margin-bottom:12px">
+                        <select id="subject-select"></select>
+                        <button id="btn-filter" class="secondary">Filtrar</button>
+                    </div>
+                    <div class="tutor-list card" id="tutor-list"></div>
+                </div>
+
+                <div class="card" style="margin-top:12px">
+                    <h3 style="margin-top:0">Reservar tutoría</h3>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                        <input id="res-date" type="date" />
+                        <input id="res-time" type="time" />
+                    </div>
+                    <select id="res-tutor" style="margin-top:8px"></select>
+                    <div style="display:flex;gap:8px;margin-top:8px">
+                        <button id="btn-book">Reservar</button>
+                        <button id="btn-view-calendar" class="secondary">Ver calendario</button>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="panel-right">
+                <div class="card">
+                    <h4 style="margin:0">Mi calendario</h4>
+                    <div id="my-sessions"></div>
+                </div>
+                <div class="card">
+                    <h4 style="margin:0">Historial y feedback</h4>
+                    <div id="history"></div>
+                </div>
+                <div class="card">
+                </div>
+            </aside>
+        </main>
+
+        
+    </div>
+
+    <div id="modal-login" class="modal">
+        <div class="dialog">
+            <h3>Iniciar sesión</h3>
+            <input id="login-email" placeholder="Correo" style="width:100%;margin-top:8px" />
+            <input id="login-pass" placeholder="Contraseña" type="password" style="width:100%;margin-top:8px" />
+            <div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end">
+                <button id="login-confirm">Entrar</button>
+                <button id="login-cancel" class="secondary">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-register" class="modal">
+        <div class="dialog">
+            <h3>Registro como estudiante/tutor</h3>
+            <select id="reg-role" style="width:100%">
+                <option value="student">Estudiante</option>
+                <option value="tutor_student">Tutor - estudiante avanzado</option>
+                <option value="tutor_teacher">Tutor - docente</option>
+            </select>
+            <input id="reg-name" placeholder="Nombre completo" style="width:100%;margin-top:8px" />
+            <input id="reg-email" placeholder="Correo institucional" style="width:100%;margin-top:8px" />
+            <input id="reg-gpa" placeholder="Promedio (si aplica)" style="width:48%;margin-top:8px;display:inline-block" />
+            <input id="reg-pass" placeholder="Contraseña" type="password" style="width:48%;margin-top:8px;display:inline-block;" />
+            <div style="margin-top:8px">
+                <label><input id="reg-free" type="checkbox" checked /> Tutorías gratuitas</label>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end">
+                <button id="reg-confirm">Crear cuenta</button>
+                <button id="reg-cancel" class="secondary">Cancelar</button>
+            </div>
+            <p class="small">Los estudiantes avanzados deben tener un buen promedio para ofrecer tutorías.</p>
+        </div>
+    </div>
+
+    <div id="modal-admin" class="modal">
+        <div class="dialog" style="max-height:80vh;overflow:auto">
+            <h3>Panel administrador - Estadísticas</h3>
+            <div class="stats" style="margin:12px 0">
+                <div class="stat"><div id="stat-tutors">0</div><div class="small">Tutores registrados</div></div>
+                <div class="stat"><div id="stat-students">0</div><div class="small">Estudiantes registrados</div></div>
+                <div class="stat"><div id="stat-sessions">0</div><div class="small">Tutorías reservadas</div></div>
+            </div>
+            <h4>Lista completa de usuarios</h4>
+            <table id="admin-users">
+                <thead>
+                    <tr><th>Nombre</th><th>Rol</th><th>Promedio</th><th>Free</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <h4 style="margin-top:12px">Reservas</h4>
+            <table id="admin-sessions">
+                <thead>
+                    <tr><th>Estudiante</th><th>Tutor</th><th>Fecha</th><th>Hora</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <div style="display:flex;justify-content:flex-end;margin-top:12px"><button id="admin-close">Cerrar</button></div>
+        </div>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="app.js"></script>
+
+
+    
+</body>
+</html>

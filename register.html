@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro - Sistema Tutorías</title>
+  <link rel="stylesheet" href="styleLogin.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card" style="max-width:420px;margin:60px auto">
+      <h2>Registro</h2>
+      <select id="reg-role" style="width:100%;margin:8px 0">
+        <option value="student">Estudiante</option>
+        <option value="tutor_student">Tutor - estudiante avanzado</option>
+        <option value="tutor_teacher">Tutor - docente</option>
+      </select>
+
+      <input id="reg-name" placeholder="Nombre completo" style="width:100%;margin:8px 0" />
+      <input id="reg-email" placeholder="Correo institucional" style="width:100%;margin:8px 0" />
+
+      <!-- Contenedor GPA -->
+      <div id="gpa-container" style="display:none;">
+        <input id="reg-gpa" placeholder="Promedio" style="width:100%;margin:8px 0" />
+      </div>
+
+      <!-- Contenedor Materia -->
+      <div id="subject-container" style="display:none;">
+        <input id="reg-subject" placeholder="Materia de tutoría" style="width:100%;margin:8px 0" />
+      </div>
+
+      <input id="reg-pass" type="password" placeholder="Contraseña" style="width:100%;margin:8px 0" />
+      <label><input id="reg-free" type="checkbox" checked /> Tutorías gratuitas</label>
+      <button id="btn-register">Crear cuenta</button>
+      <p class="small" style="margin-top:10px">
+        ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+      </p>
+    </div>
+  </div>
+  <script src="common.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

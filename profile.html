@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Perfil</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img id="logo" src="img/image1.jpeg" alt="Foto de perfil">
+        <div>
+          <h1>Mi Perfil</h1>
+        </div>
+      </div>
+      <div class="actions">
+        <a href="app.html"><button>Volver</button></a>
+      </div>
+    </header>
+
+    <main style="display:flex;justify-content:center;margin-top:30px">
+      <div class="card" style="max-width:400px;text-align:center">
+        <img id="profile-pic" src="img/image2.jpg" alt="Foto de perfil"
+             style="width:120px;height:120px;border-radius:50%;object-fit:cover" />
+        <p id="profile-name" style="margin-top:10px;font-weight:bold"></p>
+        <input type="file" id="upload-pic" accept="image/png, image/jpeg, image/jpg, image/gif" style="margin-top:10px" />
+        <div style="display:flex;gap:8px;margin-top:15px;justify-content:center">
+          <button id="profile-save">Guardar</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="profile.js"></script>
+</body>
+</html>
