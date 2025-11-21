@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Perfil – Sistema Tutorías</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Encabezado con logo a la izquierda, título centrado y botón a la derecha -->
+  <header class="profile-header">
+    <img
+      src="img/image11.png"
+      alt="Encabezado"
+      class="profile-header-img"
+    />
+    <h1 class="profile-header-title">Mi Perfil</h1>
+    <div class="profile-header-actions">
+      <a href="app.html">
+        <button>Volver</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- Línea separadora -->
+  <div class="header-divider"></div>
+
+  <!-- Contenido principal centrado -->
+  <main class="profile-main">
+    <div class="card profile-card">
+      <img
+        id="profile-pic"
+        src="img/image2.jpg"
+        alt="Foto de perfil"
+        class="profile-avatar"
+      />
+      <p id="profile-name" class="profile-name">pablo</p>
+      <input
+        type="file"
+        id="upload-pic"
+        class="profile-input-file"
+        accept="image/png, image/jpeg, image/jpg, image/gif"
+      />
+      <button id="profile-save">Guardar</button>
+    </div>
+  </main>
+
+  <script src="profile.js"></script>
+</body>
+</html>

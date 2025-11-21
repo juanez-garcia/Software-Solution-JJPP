@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema de Gestión de Tutorías – Pascual Bravo</title>
+  <!-- Tipografía y estilos -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner / Portada -->
+  <header class="banner">
+    <div class="banner-content">
+      <div class="brand">
+        <img src="img/image8.png" alt="Logo institucional" class="banner-logo" />
+        <h1>Sistema de Gestión de Tutorías</h1>
+      </div>
+      <div class="banner-actions">
+        <a href="profile.html"><button>Perfil</button></a>
+        <a href="login.html"><button>Cerrar Sesión</button></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Columna izquierda: dos cards -->
+    <main>
+      <!-- Card: Búsqueda personalizada -->
+      <section class="card search-card">
+        <h3>Búsqueda personalizada</h3>
+        <div class="search-row">
+          <input
+            id="search-subject"
+            type="text"
+            placeholder="Buscar por materia (ej. Matemáticas)"
+          />
+          <select id="filter-role">
+            <option value="all">Todos los tutores</option>
+            <option value="student">Estudiantes avanzados</option>
+            <option value="teacher">Docentes</option>
+          </select>
+        </div>
+        <div class="actions-row">
+          <select id="subject-select">
+            <option value="">Selecciona una asignatura</option>
+          </select>
+          <button id="btn-filter" class="secondary">Filtrar</button>
+        </div>
+      </section>
+
+      <!-- Card: Reservar tutoría -->
+      <section class="card booking-card">
+        <h3>Reservar tutoría</h3>
+        <div class="datetime-row">
+          <input id="res-date" type="date" />
+          <input id="res-time" type="time" />
+        </div>
+        <select id="res-tutor">
+          <option value="">Selecciona un tutor</option>
+        </select>
+        <div class="actions-row">
+          <button id="btn-book">Reservar</button>
+          <button id="btn-view-calendar" class="secondary">
+            Ver calendario
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Columna derecha: dos cards -->
+    <aside class="panel-right">
+      <section class="card calendar-card">
+        <h4>Mi calendario</h4>
+        <div id="my-sessions"></div>
+      </section>
+
+      <section class="card history-card">
+        <h4>Historial y feedback</h4>
+        <div id="history"></div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- Modales (sin cambios en funcionalidad) -->
+  <div id="modal-login" class="modal">
+    <!-- ... -->
+  </div>
+  <div id="modal-register" class="modal">
+    <!-- ... -->
+  </div>
+  <div id="modal-admin" class="modal">
+    <!-- ... -->
+  </div>
+
+  <script src="common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

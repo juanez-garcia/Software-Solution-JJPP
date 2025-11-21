@@ -1,0 +1,289 @@
+/* --- Paleta, tipografía y fondo blanco --- */
+:root {
+  --primary-1: #083E65;
+  --primary-2: #552CB7;
+  --primary-3: #3C75BA;
+  --secondary-1: #ACE576;
+  --secondary-2: #FFC74E;
+  --secondary-3: #00AEC6;
+  --font-base: "Open Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-base);
+  background: #ffffff;
+  color: var(--primary-1);
+}
+
+/* Banner / Portada */
+.banner {
+  position: relative;
+  background: url("img/image10.png") center/cover no-repeat;
+  padding: 20px 0;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(7, 98, 163, 0.75);
+  z-index: 1;
+}
+.banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.banner-content .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.banner-logo {
+  height: 60px;
+  width: auto;
+  border-radius: 8px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.banner-content h1 {
+  font-size: 24px;
+  color: #fff;
+}
+.banner-actions button {
+  margin-left: 16px;
+  background: var(--primary-1);
+}
+.banner-actions button:hover {
+  background: var(--primary-3);
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 0 20px;
+  gap: 24px;
+}
+
+/* Columna izquierda */
+main {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Columna derecha */
+.panel-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Estilo común para cards */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+/* Encabezados internos */
+.card h3,
+.card h4 {
+  margin: 0 0 16px;
+  color: var(--primary-1);
+}
+
+/* Filtrado */
+.search-row,
+.datetime-row,
+.actions-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+input,
+select {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid var(--primary-3);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus,
+select:focus {
+  border-color: var(--secondary-3);
+}
+
+/* Botones generales */
+button {
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button + button,
+.actions-row button + button {
+  margin-left: 12px;
+}
+button {
+  background: var(--primary-3);
+  color: #fff;
+}
+button:hover {
+  background: var(--primary-1);
+}
+button.secondary {
+  background: transparent;
+  color: var(--primary-3);
+  border: 2px solid var(--primary-3);
+}
+button.secondary:hover {
+  background: var(--primary-3);
+  color: #fff;
+}
+
+/* Tutor list dentro del card de búsqueda */
+.tutor-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+/* margen entre el selector de tutor y los botones */
+.booking-card #res-tutor {
+  margin-bottom: 16px;
+}
+/* ========================================
+   PROFILE PAGE – AJUSTES DE LAYOUT
+   ======================================== */
+
+/* Encabezado: logo a la izquierda, título centrado, botón derecha */
+/* PROFILE PAGE – AJUSTES DE LAYOUT CORREGIDOS */
+
+/* Encabezado: logo a la izquierda, título centrado absolutamente, botón a la derecha */
+.profile-header {
+  position: relative;           /* necesario para centrar el título */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(7, 98, 163, 0.75);
+  height: 120px;
+  padding: 0 20px;
+}
+
+.profile-header-img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Este bloque sustituye al antiguo .profile-header-title */
+.profile-header-title {
+  position: absolute;           /* lo saca del flujo flex para centrar */
+  left: 50%;                    /* punto medio del header */
+  transform: translateX(-50%);  /* desplaza la mitad de su propio ancho */
+  margin: 0;
+  font-size: 24px;
+  color: #fff;
+  white-space: nowrap;          /* evita que baje de línea */
+  z-index: 2;                   /* sobre el fondo y pseudo‐elementos */
+}
+
+/* Botón “Volver” */
+.profile-header-actions button {
+  background: var(--primary-3);
+  color: #fff;
+}
+
+
+.profile-header-actions button {
+  background: var(--primary-1);
+  color: #fff;
+}
+
+/* Separador */
+.header-divider {
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-1);
+}
+
+/* Main centrado vertical y horizontalmente */
+.profile-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 122px); /* altura total menos header + divider */
+  padding: 20px;
+}
+
+/* Card de contenido */
+.profile-card {
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  padding: 24px;
+}
+
+/* Avatar */
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Nombre */
+.profile-name {
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--primary-2);
+  text-transform: capitalize;
+}
+
+/* Input de archivo */
+.profile-input-file {
+  margin-top: 10px;
+}
+
+/* Botón Guardar */
+#profile-save {
+  margin-top: 15px;
+  padding: 10px 24px;
+  background: var(--primary-3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#profile-save:hover {
+  background: var(--primary-1);
+}
+
