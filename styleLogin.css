@@ -1,0 +1,142 @@
+/* --- Variables de paleta de colores --- */
+:root {
+  --primary-1: #083E65;
+  --primary-2: #552CB7;
+  --primary-3: #3C75BA;
+  --secondary-1: #ACE576;
+  --secondary-2: #FFC74E;
+  --secondary-3: #00AEC6;
+  --font-base: "Open Sans", sans-serif;
+}
+
+/* Reset y fondo animado */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--font-base);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: cambiarFondo 20s infinite;
+}
+@keyframes cambiarFondo {
+  0%   { background-image: url("img/image3.jpg"); }
+  25%  { background-image: url("img/image4.jpg"); }
+  50%  { background-image: url("img/image5.jpeg"); }
+  75%  { background-image: url("img/image6.jpg"); }
+  100% { background-image: url("img/image7.jpg"); }
+}
+
+/* Tarjeta semitransparente */
+.login-page {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+.login-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 32px 24px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+}
+
+/* Título */
+.login-card h2 {
+  font-size: 24px;
+  color: var(--primary-1);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Form-group general */
+.form-group {
+  margin-bottom: 16px;
+}
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: var(--primary-1);
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid var(--primary-3);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--secondary-3);
+}
+
+/* Checkbox layout */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.checkbox-group input {
+  width: auto;
+  margin: 0;
+}
+.checkbox-group label {
+  margin: 0;
+  font-size: 14px;
+  color: var(--primary-1);
+}
+
+/* Botón principal */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: var(--primary-3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.login-card button:hover {
+  background: var(--primary-1);
+}
+
+/* Enlace de retorno a login */
+.register-prompt {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--primary-1);
+}
+.register-prompt a {
+  color: var(--primary-1);
+  text-decoration: none;
+  font-weight: 600;
+}
+.register-prompt a:hover {
+  text-decoration: underline;
+}
+
+/* Imagen debajo del título */
+.login-card .header-img {
+  display: block;   
+  height: auto;       
+  width: 50%;
+  max-width: 250px;
+  border-radius: 8px;
+  margin: 16px auto;
+  opacity: 0.9;
+}

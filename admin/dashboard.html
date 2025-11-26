@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Administrador – Sistema Tutorías</title>
+  <link rel="stylesheet" href="/admin/stylesAdmin.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2>Administrador</h2>
+    <ul>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="users.html">Estudiantes</a></li>
+      <li><a href="tutors.html">Tutores</a></li>
+      <li><a href="reservas.html">Reservas</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="../login.html">Cerrar sesion</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h1>Panel general</h1>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <h3>Estudiantes registrados</h3>
+        <p id="totalUsers">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Tutores activos</h3>
+        <p id="totalTutors">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Reservas del mes</h3>
+        <p id="totalResMonth">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Materia más solicitada</h3>
+        <p id="topSubject">—</p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

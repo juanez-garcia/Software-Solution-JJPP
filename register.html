@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro – Sistema Tutorías</title>
+  <!-- Tipografía Open Sans -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styleLogin.css" />
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <h2>Nuevo Registro</h2>
+
+      <img
+        src="img/image2RemoveBg.png"
+        alt="Imagen de bienvenida"
+        class="header-img"
+      />
+
+      <div class="form-group">
+        <label for="reg-role">Perfil</label>
+        <select id="reg-role">
+          <option value="student">Estudiante</option>
+          <option value="admin">Administrador</option>
+          <option value="tutor_student">Tutor - estudiante avanzado</option>
+          <option value="tutor_teacher">Tutor - docente</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="reg-name">Nombre completo</label>
+        <input
+          id="reg-name"
+          type="text"
+          placeholder="Nombre completo"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="reg-email">Correo institucional</label>
+        <input
+          id="reg-email"
+          type="email"
+          placeholder="ejemplo@pascualbravo.edu.co"
+        />
+      </div>
+
+      <div class="form-group" id="gpa-container" style="display:none;">
+        <label for="reg-gpa">Promedio</label>
+        <input
+          id="reg-gpa"
+          type="text"
+          placeholder="Promedio"
+        />
+      </div>
+
+      <div class="form-group" id="subject-container" style="display:none;">
+        <label for="reg-subject">Materia de tutoría</label>
+        <input
+          id="reg-subject"
+          type="text"
+          placeholder="Materia de tutoría"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="reg-pass">Contraseña</label>
+        <input
+          id="reg-pass"
+          type="password"
+          placeholder="••••••••"
+        />
+      </div>
+
+      <div class="form-group checkbox-group" id="free-container">
+        <input
+          id="reg-free"
+          type="checkbox"
+          checked
+        />
+        <label for="reg-free">Tutorías gratuitas</label>
+      </div>
+
+      <button id="btn-register">Crear cuenta</button>
+      
+
+      <p class="register-prompt">
+        ¿Ya tienes cuenta?
+        <a href="login.html">Inicia sesión aquí</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="register.js"></script>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Gestión Estudiantes</title>
+  <link rel="stylesheet" href="/admin/stylesUsers.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>Administrador</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="users.html" class="active">Estudiantes</a></li>
+      <li><a href="tutors.html">Tutores</a></li>
+      <li><a href="reservas.html">Reservas</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="../login.html">Cerrar sesion</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <header class="content-header">
+      <h1>Gestión de Estudiantes</h1>
+      <div>
+        <button id="btn-add" class="primary">+ Nuevo estudiante</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="controls">
+        <input id="search" placeholder="Buscar por nombre o correo..." />
+        <select id="pageSize">
+          <option value="5">5 / página</option>
+          <option value="10" selected>10 / página</option>
+          <option value="25">25 / página</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table id="students-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <button id="prevPage">Anterior</button>
+        <span id="pageInfo">Página 1</span>
+        <button id="nextPage">Siguiente</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal: Crear / Editar -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <h3 id="modal-title">Nuevo estudiante</h3>
+
+      <label>Nombre</label>
+      <input id="input-name" type="text" />
+
+      <label>Correo</label>
+      <input id="input-email" type="email" />
+
+      <label>Contraseña</label>
+      <input id="input-pass" type="password" />
+
+      <div class="modal-actions">
+        <button id="modal-save" class="primary">Guardar</button>
+        <button id="modal-cancel" class="secondary">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin_users.js"></script>
+</body>
+</html>
